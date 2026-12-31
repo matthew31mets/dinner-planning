@@ -1,0 +1,2014 @@
+[
+ {
+  "id": "chicken",
+  "name": "Chicken breast, boneless",
+  "aisle": "p",
+  "gramsPerCup": 140,
+  "gramsEach": 200,
+  "flags": "m",
+  "kcalPer100g": 120,
+  "proteinPer100g": 22.5,
+  "fdcId": "171077",
+  "typicalPrice": {
+   "price": 3.99,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "thigh",
+  "name": "Chicken thighs, skinless",
+  "aisle": "p",
+  "gramsPerCup": 140,
+  "gramsEach": 115,
+  "flags": "m",
+  "kcalPer100g": 121,
+  "proteinPer100g": 19.7,
+  "fdcId": "173627",
+  "typicalPrice": {
+   "price": 3.99,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "legs",
+  "name": "Chicken pieces, skinless",
+  "aisle": "p",
+  "gramsPerCup": null,
+  "gramsEach": 140,
+  "flags": "m",
+  "kcalPer100g": 120,
+  "proteinPer100g": 19.2,
+  "fdcId": "173619",
+  "typicalPrice": {
+   "price": 2.49,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "turkey",
+  "name": "Ground turkey, lean",
+  "aisle": "p",
+  "gramsPerCup": null,
+  "gramsEach": null,
+  "flags": "m",
+  "kcalPer100g": 148,
+  "proteinPer100g": 19.7,
+  "fdcId": "171505",
+  "typicalPrice": {
+   "price": 5.99,
+   "grams": 454,
+   "perLb": false
+  }
+ },
+ {
+  "id": "beef",
+  "name": "Ground beef, lean",
+  "aisle": "p",
+  "gramsPerCup": null,
+  "gramsEach": null,
+  "flags": "mb",
+  "kcalPer100g": 176,
+  "proteinPer100g": 20,
+  "fdcId": "174030",
+  "typicalPrice": {
+   "price": 6.99,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "steak",
+  "name": "Beef steak, flank or sirloin",
+  "aisle": "p",
+  "gramsPerCup": null,
+  "gramsEach": 85,
+  "flags": "mb",
+  "kcalPer100g": 149,
+  "proteinPer100g": 21.7,
+  "fdcId": "168609",
+  "typicalPrice": {
+   "price": 9.99,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "pork",
+  "name": "Pork chops",
+  "aisle": "p",
+  "gramsPerCup": null,
+  "gramsEach": 140,
+  "flags": "mk",
+  "kcalPer100g": 143,
+  "proteinPer100g": 21.4,
+  "fdcId": "168230",
+  "typicalPrice": {
+   "price": 4.99,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "porktend",
+  "name": "Pork tenderloin",
+  "aisle": "p",
+  "gramsPerCup": null,
+  "gramsEach": null,
+  "flags": "mk",
+  "kcalPer100g": 109,
+  "proteinPer100g": 21,
+  "fdcId": "168249",
+  "typicalPrice": {
+   "price": 4.99,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "gpork",
+  "name": "Ground pork",
+  "aisle": "p",
+  "gramsPerCup": null,
+  "gramsEach": null,
+  "flags": "mk",
+  "kcalPer100g": 263,
+  "proteinPer100g": 16.9,
+  "fdcId": "167902",
+  "typicalPrice": {
+   "price": 4.99,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "salmon",
+  "name": "Salmon",
+  "aisle": "p",
+  "gramsPerCup": null,
+  "gramsEach": 142,
+  "flags": "f",
+  "kcalPer100g": 208,
+  "proteinPer100g": 20.4,
+  "fdcId": "175167",
+  "typicalPrice": {
+   "price": 11.99,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "cod",
+  "name": "White fish, such as cod or tilapia",
+  "aisle": "p",
+  "gramsPerCup": null,
+  "gramsEach": 113,
+  "flags": "f",
+  "kcalPer100g": 82,
+  "proteinPer100g": 17.8,
+  "fdcId": "171955",
+  "typicalPrice": {
+   "price": 8.99,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "shrimp",
+  "name": "Shrimp",
+  "aisle": "p",
+  "gramsPerCup": null,
+  "gramsEach": 14,
+  "flags": "h",
+  "kcalPer100g": 85,
+  "proteinPer100g": 20.1,
+  "fdcId": "175179",
+  "typicalPrice": {
+   "price": 8.99,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "egg",
+  "name": "Eggs",
+  "aisle": "p",
+  "gramsPerCup": null,
+  "gramsEach": 50,
+  "flags": "e",
+  "kcalPer100g": 143,
+  "proteinPer100g": 12.6,
+  "fdcId": "171287",
+  "typicalPrice": {
+   "price": 3.49,
+   "grams": 600,
+   "perLb": false
+  }
+ },
+ {
+  "id": "tofu",
+  "name": "Firm tofu",
+  "aisle": "p",
+  "gramsPerCup": null,
+  "gramsEach": 397,
+  "flags": "s",
+  "kcalPer100g": 144,
+  "proteinPer100g": 17.3,
+  "fdcId": "172475",
+  "typicalPrice": {
+   "price": 2.79,
+   "grams": 397,
+   "perLb": false
+  }
+ },
+ {
+  "id": "bean",
+  "name": "Black beans, canned",
+  "aisle": "p",
+  "gramsPerCup": 172,
+  "gramsEach": 250,
+  "flags": "",
+  "kcalPer100g": 132,
+  "proteinPer100g": 8.86,
+  "fdcId": "173735",
+  "typicalPrice": {
+   "price": 1.25,
+   "grams": 250,
+   "perLb": false
+  }
+ },
+ {
+  "id": "chickpea",
+  "name": "Chickpeas, canned",
+  "aisle": "p",
+  "gramsPerCup": 172,
+  "gramsEach": 250,
+  "flags": "",
+  "kcalPer100g": 139,
+  "proteinPer100g": 7.05,
+  "fdcId": "173800",
+  "typicalPrice": {
+   "price": 1.25,
+   "grams": 250,
+   "perLb": false
+  }
+ },
+ {
+  "id": "kidney",
+  "name": "Kidney beans, canned",
+  "aisle": "p",
+  "gramsPerCup": 172,
+  "gramsEach": 250,
+  "flags": "",
+  "kcalPer100g": 121,
+  "proteinPer100g": 8.12,
+  "fdcId": "175243",
+  "typicalPrice": {
+   "price": 1.25,
+   "grams": 250,
+   "perLb": false
+  }
+ },
+ {
+  "id": "lentil",
+  "name": "Lentils, dry",
+  "aisle": "p",
+  "gramsPerCup": 192,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 352,
+  "proteinPer100g": 24.6,
+  "fdcId": "172420",
+  "typicalPrice": {
+   "price": 2.29,
+   "grams": 454,
+   "perLb": false
+  }
+ },
+ {
+  "id": "pasta",
+  "name": "Pasta, dry",
+  "aisle": "s",
+  "gramsPerCup": 113,
+  "gramsEach": null,
+  "flags": "g",
+  "kcalPer100g": 371,
+  "proteinPer100g": 13,
+  "fdcId": "169736",
+  "typicalPrice": {
+   "price": 1.79,
+   "grams": 454,
+   "perLb": false
+  }
+ },
+ {
+  "id": "noodle",
+  "name": "Egg noodles, dry",
+  "aisle": "s",
+  "gramsPerCup": 38,
+  "gramsEach": null,
+  "flags": "ge",
+  "kcalPer100g": 384,
+  "proteinPer100g": 14.2,
+  "fdcId": "169731",
+  "typicalPrice": {
+   "price": 2.49,
+   "grams": 340,
+   "perLb": false
+  }
+ },
+ {
+  "id": "udon",
+  "name": "Soba noodles",
+  "aisle": "s",
+  "gramsPerCup": null,
+  "gramsEach": null,
+  "flags": "g",
+  "kcalPer100g": 336,
+  "proteinPer100g": 14.4,
+  "fdcId": "168906",
+  "typicalPrice": {
+   "price": 2.99,
+   "grams": 227,
+   "perLb": false
+  }
+ },
+ {
+  "id": "rice",
+  "name": "White rice, dry",
+  "aisle": "s",
+  "gramsPerCup": 185,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 365,
+  "proteinPer100g": 7.13,
+  "fdcId": "168877",
+  "typicalPrice": {
+   "price": 2.49,
+   "grams": 907,
+   "perLb": false
+  }
+ },
+ {
+  "id": "couscous",
+  "name": "Couscous",
+  "aisle": "s",
+  "gramsPerCup": 175,
+  "gramsEach": null,
+  "flags": "g",
+  "kcalPer100g": 376,
+  "proteinPer100g": 12.8,
+  "fdcId": "169699",
+  "typicalPrice": {
+   "price": 2.79,
+   "grams": 283,
+   "perLb": false
+  }
+ },
+ {
+  "id": "potato",
+  "name": "Potatoes",
+  "aisle": "s",
+  "gramsPerCup": 150,
+  "gramsEach": 213,
+  "flags": "",
+  "kcalPer100g": 77,
+  "proteinPer100g": 2.05,
+  "fdcId": "170026",
+  "typicalPrice": {
+   "price": 1.29,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "tortilla",
+  "name": "Corn tortillas",
+  "aisle": "s",
+  "gramsPerCup": null,
+  "gramsEach": 26,
+  "flags": "",
+  "kcalPer100g": 218,
+  "proteinPer100g": 5.7,
+  "fdcId": "175036",
+  "typicalPrice": {
+   "price": 2.99,
+   "grams": 780,
+   "perLb": false
+  }
+ },
+ {
+  "id": "bun",
+  "name": "Whole-wheat buns or rolls",
+  "aisle": "s",
+  "gramsPerCup": null,
+  "gramsEach": 50,
+  "flags": "g",
+  "kcalPer100g": 266,
+  "proteinPer100g": 8.7,
+  "fdcId": "172794",
+  "typicalPrice": {
+   "price": 3.49,
+   "grams": 400,
+   "perLb": false
+  }
+ },
+ {
+  "id": "pita",
+  "name": "Whole-wheat pitas",
+  "aisle": "s",
+  "gramsPerCup": null,
+  "gramsEach": 64,
+  "flags": "g",
+  "kcalPer100g": 262,
+  "proteinPer100g": 9.8,
+  "fdcId": "174916",
+  "typicalPrice": {
+   "price": 2.99,
+   "grams": 340,
+   "perLb": false
+  }
+ },
+ {
+  "id": "crumbs",
+  "name": "Breadcrumbs",
+  "aisle": "s",
+  "gramsPerCup": 108,
+  "gramsEach": null,
+  "flags": "g",
+  "kcalPer100g": 395,
+  "proteinPer100g": 13.4,
+  "fdcId": "174928",
+  "typicalPrice": {
+   "price": 2.49,
+   "grams": 425,
+   "perLb": false
+  }
+ },
+ {
+  "id": "onion",
+  "name": "Onions",
+  "aisle": "v",
+  "gramsPerCup": 160,
+  "gramsEach": 150,
+  "flags": "",
+  "kcalPer100g": 40,
+  "proteinPer100g": 1.1,
+  "fdcId": "170000",
+  "typicalPrice": {
+   "price": 1.49,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "scallion",
+  "name": "Scallions",
+  "aisle": "v",
+  "gramsPerCup": 100,
+  "gramsEach": 15,
+  "flags": "",
+  "kcalPer100g": 32,
+  "proteinPer100g": 1.83,
+  "fdcId": "170005",
+  "typicalPrice": {
+   "price": 1.29,
+   "grams": 100,
+   "perLb": false
+  }
+ },
+ {
+  "id": "leek",
+  "name": "Leeks",
+  "aisle": "v",
+  "gramsPerCup": 89,
+  "gramsEach": 90,
+  "flags": "",
+  "kcalPer100g": 61,
+  "proteinPer100g": 1.5,
+  "fdcId": "169246",
+  "typicalPrice": {
+   "price": 3.49,
+   "grams": 400,
+   "perLb": false
+  }
+ },
+ {
+  "id": "garlic",
+  "name": "Garlic",
+  "aisle": "v",
+  "gramsPerCup": 136,
+  "gramsEach": 3,
+  "flags": "",
+  "kcalPer100g": 149,
+  "proteinPer100g": 6.36,
+  "fdcId": "169230",
+  "typicalPrice": {
+   "price": 0.79,
+   "grams": 50,
+   "perLb": false
+  }
+ },
+ {
+  "id": "ginger",
+  "name": "Fresh ginger",
+  "aisle": "v",
+  "gramsPerCup": 96,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 80,
+  "proteinPer100g": 1.82,
+  "fdcId": "169231",
+  "typicalPrice": {
+   "price": 0.99,
+   "grams": 100,
+   "perLb": false
+  }
+ },
+ {
+  "id": "pepper",
+  "name": "Bell peppers",
+  "aisle": "v",
+  "gramsPerCup": 149,
+  "gramsEach": 160,
+  "flags": "",
+  "kcalPer100g": 26,
+  "proteinPer100g": 0.99,
+  "fdcId": "170108",
+  "typicalPrice": {
+   "price": 2.99,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "tomato",
+  "name": "Tomatoes",
+  "aisle": "v",
+  "gramsPerCup": 180,
+  "gramsEach": 150,
+  "flags": "",
+  "kcalPer100g": 18,
+  "proteinPer100g": 0.88,
+  "fdcId": "170457",
+  "typicalPrice": {
+   "price": 2.49,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "cherrytom",
+  "name": "Cherry tomatoes",
+  "aisle": "v",
+  "gramsPerCup": 149,
+  "gramsEach": 17,
+  "flags": "",
+  "kcalPer100g": 18,
+  "proteinPer100g": 0.88,
+  "fdcId": "170457",
+  "typicalPrice": {
+   "price": 2.99,
+   "grams": 283,
+   "perLb": false
+  }
+ },
+ {
+  "id": "celery",
+  "name": "Celery",
+  "aisle": "v",
+  "gramsPerCup": 101,
+  "gramsEach": 40,
+  "flags": "",
+  "kcalPer100g": 14,
+  "proteinPer100g": 0.69,
+  "fdcId": "169988",
+  "typicalPrice": {
+   "price": 1.99,
+   "grams": 454,
+   "perLb": false
+  }
+ },
+ {
+  "id": "carrot",
+  "name": "Carrots",
+  "aisle": "v",
+  "gramsPerCup": 128,
+  "gramsEach": 61,
+  "flags": "",
+  "kcalPer100g": 41,
+  "proteinPer100g": 0.93,
+  "fdcId": "170393",
+  "typicalPrice": {
+   "price": 1.49,
+   "grams": 454,
+   "perLb": false
+  }
+ },
+ {
+  "id": "broccoli",
+  "name": "Broccoli",
+  "aisle": "v",
+  "gramsPerCup": 91,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 34,
+  "proteinPer100g": 2.82,
+  "fdcId": "170379",
+  "typicalPrice": {
+   "price": 2.49,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "zucchini",
+  "name": "Zucchini",
+  "aisle": "v",
+  "gramsPerCup": 124,
+  "gramsEach": 196,
+  "flags": "",
+  "kcalPer100g": 17,
+  "proteinPer100g": 1.21,
+  "fdcId": "169291",
+  "typicalPrice": {
+   "price": 1.99,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "eggplant",
+  "name": "Eggplant",
+  "aisle": "v",
+  "gramsPerCup": 82,
+  "gramsEach": 400,
+  "flags": "",
+  "kcalPer100g": 25,
+  "proteinPer100g": 0.98,
+  "fdcId": "169228",
+  "typicalPrice": {
+   "price": 1.99,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "mushroom",
+  "name": "Mushrooms",
+  "aisle": "v",
+  "gramsPerCup": 70,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 22,
+  "proteinPer100g": 3.09,
+  "fdcId": "169251",
+  "typicalPrice": {
+   "price": 2.79,
+   "grams": 227,
+   "perLb": false
+  }
+ },
+ {
+  "id": "spinach",
+  "name": "Spinach",
+  "aisle": "v",
+  "gramsPerCup": 30,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 23,
+  "proteinPer100g": 2.86,
+  "fdcId": "168462",
+  "typicalPrice": {
+   "price": 2.99,
+   "grams": 227,
+   "perLb": false
+  }
+ },
+ {
+  "id": "kale",
+  "name": "Kale",
+  "aisle": "v",
+  "gramsPerCup": 25,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 35,
+  "proteinPer100g": 2.92,
+  "fdcId": "168421",
+  "typicalPrice": {
+   "price": 2.49,
+   "grams": 227,
+   "perLb": false
+  }
+ },
+ {
+  "id": "lettuce",
+  "name": "Leaf lettuce",
+  "aisle": "v",
+  "gramsPerCup": 47,
+  "gramsEach": 15,
+  "flags": "",
+  "kcalPer100g": 15,
+  "proteinPer100g": 1.36,
+  "fdcId": "169249",
+  "typicalPrice": {
+   "price": 2.49,
+   "grams": 300,
+   "perLb": false
+  }
+ },
+ {
+  "id": "cabbage",
+  "name": "Cabbage, green or napa",
+  "aisle": "v",
+  "gramsPerCup": 82,
+  "gramsEach": 900,
+  "flags": "",
+  "kcalPer100g": 25,
+  "proteinPer100g": 1.28,
+  "fdcId": "169975",
+  "typicalPrice": {
+   "price": 1.29,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "greenbean",
+  "name": "Green beans",
+  "aisle": "v",
+  "gramsPerCup": 100,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 31,
+  "proteinPer100g": 1.83,
+  "fdcId": "169961",
+  "typicalPrice": {
+   "price": 2.99,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "cucumber",
+  "name": "Cucumbers",
+  "aisle": "v",
+  "gramsPerCup": 119,
+  "gramsEach": 280,
+  "flags": "",
+  "kcalPer100g": 15,
+  "proteinPer100g": 0.65,
+  "fdcId": "168409",
+  "typicalPrice": {
+   "price": 0.89,
+   "grams": 280,
+   "perLb": false
+  }
+ },
+ {
+  "id": "peas",
+  "name": "Peas, frozen",
+  "aisle": "v",
+  "gramsPerCup": 134,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 77,
+  "proteinPer100g": 5.22,
+  "fdcId": "170016",
+  "typicalPrice": {
+   "price": 1.49,
+   "grams": 340,
+   "perLb": false
+  }
+ },
+ {
+  "id": "corn",
+  "name": "Corn, frozen",
+  "aisle": "v",
+  "gramsPerCup": 136,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 88,
+  "proteinPer100g": 3.02,
+  "fdcId": "168398",
+  "typicalPrice": {
+   "price": 1.79,
+   "grams": 340,
+   "perLb": false
+  }
+ },
+ {
+  "id": "avocado",
+  "name": "Avocados",
+  "aisle": "v",
+  "gramsPerCup": 150,
+  "gramsEach": 150,
+  "flags": "",
+  "kcalPer100g": 160,
+  "proteinPer100g": 2,
+  "fdcId": "171705",
+  "typicalPrice": {
+   "price": 1.5,
+   "grams": 150,
+   "perLb": false
+  }
+ },
+ {
+  "id": "apple",
+  "name": "Apples",
+  "aisle": "v",
+  "gramsPerCup": 125,
+  "gramsEach": 182,
+  "flags": "",
+  "kcalPer100g": 52,
+  "proteinPer100g": 0.26,
+  "fdcId": "171688",
+  "typicalPrice": {
+   "price": 1.99,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "orange",
+  "name": "Oranges",
+  "aisle": "v",
+  "gramsPerCup": 180,
+  "gramsEach": 140,
+  "flags": "",
+  "kcalPer100g": 47,
+  "proteinPer100g": 0.94,
+  "fdcId": "169097",
+  "typicalPrice": {
+   "price": 1.79,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "lemon",
+  "name": "Lemons",
+  "aisle": "v",
+  "gramsPerCup": 240,
+  "gramsEach": 45,
+  "flags": "",
+  "kcalPer100g": 22,
+  "proteinPer100g": 0.35,
+  "fdcId": "167747",
+  "typicalPrice": {
+   "price": 0.79,
+   "grams": 45,
+   "perLb": false
+  }
+ },
+ {
+  "id": "lime",
+  "name": "Limes",
+  "aisle": "v",
+  "gramsPerCup": 240,
+  "gramsEach": 30,
+  "flags": "",
+  "kcalPer100g": 25,
+  "proteinPer100g": 0.42,
+  "fdcId": "168156",
+  "typicalPrice": {
+   "price": 0.5,
+   "grams": 30,
+   "perLb": false
+  }
+ },
+ {
+  "id": "cheddar",
+  "name": "Cheddar",
+  "aisle": "f",
+  "gramsPerCup": 113,
+  "gramsEach": null,
+  "flags": "d",
+  "kcalPer100g": 403,
+  "proteinPer100g": 22.9,
+  "fdcId": "173414",
+  "typicalPrice": {
+   "price": 3.49,
+   "grams": 227,
+   "perLb": false
+  }
+ },
+ {
+  "id": "mozz",
+  "name": "Mozzarella, part-skim",
+  "aisle": "f",
+  "gramsPerCup": 113,
+  "gramsEach": null,
+  "flags": "d",
+  "kcalPer100g": 254,
+  "proteinPer100g": 24.3,
+  "fdcId": "170847",
+  "typicalPrice": {
+   "price": 2.99,
+   "grams": 227,
+   "perLb": false
+  }
+ },
+ {
+  "id": "parm",
+  "name": "Parmesan",
+  "aisle": "f",
+  "gramsPerCup": 80,
+  "gramsEach": null,
+  "flags": "d",
+  "kcalPer100g": 420,
+  "proteinPer100g": 28.4,
+  "fdcId": "171247",
+  "typicalPrice": {
+   "price": 4.49,
+   "grams": 142,
+   "perLb": false
+  }
+ },
+ {
+  "id": "feta",
+  "name": "Feta",
+  "aisle": "f",
+  "gramsPerCup": 150,
+  "gramsEach": null,
+  "flags": "d",
+  "kcalPer100g": 265,
+  "proteinPer100g": 14.2,
+  "fdcId": "173420",
+  "typicalPrice": {
+   "price": 4.49,
+   "grams": 170,
+   "perLb": false
+  }
+ },
+ {
+  "id": "yogurt",
+  "name": "Plain yogurt, nonfat",
+  "aisle": "f",
+  "gramsPerCup": 245,
+  "gramsEach": null,
+  "flags": "d",
+  "kcalPer100g": 56,
+  "proteinPer100g": 5.73,
+  "fdcId": "170887",
+  "typicalPrice": {
+   "price": 5.49,
+   "grams": 907,
+   "perLb": false
+  }
+ },
+ {
+  "id": "sourcream",
+  "name": "Sour cream",
+  "aisle": "f",
+  "gramsPerCup": 230,
+  "gramsEach": null,
+  "flags": "d",
+  "kcalPer100g": 198,
+  "proteinPer100g": 2.44,
+  "fdcId": "171257",
+  "typicalPrice": {
+   "price": 2.49,
+   "grams": 454,
+   "perLb": false
+  }
+ },
+ {
+  "id": "milk",
+  "name": "Milk, low-fat",
+  "aisle": "f",
+  "gramsPerCup": 245,
+  "gramsEach": null,
+  "flags": "d",
+  "kcalPer100g": 42,
+  "proteinPer100g": 3.37,
+  "fdcId": "170872",
+  "typicalPrice": {
+   "price": 1.99,
+   "grams": 946,
+   "perLb": false
+  }
+ },
+ {
+  "id": "ctom",
+  "name": "Diced or whole tomatoes, canned",
+  "aisle": "x",
+  "gramsPerCup": 240,
+  "gramsEach": 411,
+  "flags": "",
+  "kcalPer100g": 16,
+  "proteinPer100g": 0.79,
+  "fdcId": "170051",
+  "typicalPrice": {
+   "price": 1.49,
+   "grams": 411,
+   "perLb": false
+  }
+ },
+ {
+  "id": "tsauce",
+  "name": "Tomato sauce, canned",
+  "aisle": "x",
+  "gramsPerCup": 245,
+  "gramsEach": 425,
+  "flags": "",
+  "kcalPer100g": 24,
+  "proteinPer100g": 1.2,
+  "fdcId": "170054",
+  "typicalPrice": {
+   "price": 1.29,
+   "grams": 425,
+   "perLb": false
+  }
+ },
+ {
+  "id": "tpaste",
+  "name": "Tomato paste",
+  "aisle": "x",
+  "gramsPerCup": 262,
+  "gramsEach": 170,
+  "flags": "",
+  "kcalPer100g": 82,
+  "proteinPer100g": 4.32,
+  "fdcId": "170459",
+  "typicalPrice": {
+   "price": 0.99,
+   "grams": 170,
+   "perLb": false
+  }
+ },
+ {
+  "id": "psauce",
+  "name": "Pasta sauce, no salt added",
+  "aisle": "x",
+  "gramsPerCup": 250,
+  "gramsEach": 680,
+  "flags": "",
+  "kcalPer100g": 50,
+  "proteinPer100g": 1.39,
+  "fdcId": "171192",
+  "typicalPrice": {
+   "price": 2.99,
+   "grams": 680,
+   "perLb": false
+  }
+ },
+ {
+  "id": "sundried",
+  "name": "Sun-dried tomatoes",
+  "aisle": "x",
+  "gramsPerCup": 54,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 258,
+  "proteinPer100g": 14.1,
+  "fdcId": "168567",
+  "typicalPrice": {
+   "price": 4.99,
+   "grams": 227,
+   "perLb": false
+  }
+ },
+ {
+  "id": "broth",
+  "name": "Chicken broth, low-sodium",
+  "aisle": "x",
+  "gramsPerCup": 240,
+  "gramsEach": 411,
+  "flags": "m",
+  "kcalPer100g": 6,
+  "proteinPer100g": 0.64,
+  "fdcId": "174536",
+  "typicalPrice": {
+   "price": 1.99,
+   "grams": 907,
+   "perLb": false
+  }
+ },
+ {
+  "id": "bbroth",
+  "name": "Beef broth, low-sodium",
+  "aisle": "x",
+  "gramsPerCup": 240,
+  "gramsEach": 411,
+  "flags": "mb",
+  "kcalPer100g": 7,
+  "proteinPer100g": 1.14,
+  "fdcId": "171538",
+  "typicalPrice": {
+   "price": 2.29,
+   "grams": 907,
+   "perLb": false
+  }
+ },
+ {
+  "id": "vbroth",
+  "name": "Vegetable or chicken broth, low-sodium",
+  "aisle": "x",
+  "gramsPerCup": 240,
+  "gramsEach": 411,
+  "flags": "",
+  "kcalPer100g": 6,
+  "proteinPer100g": 0.23,
+  "fdcId": "171180",
+  "typicalPrice": {
+   "price": 1.99,
+   "grams": 907,
+   "perLb": false
+  }
+ },
+ {
+  "id": "coconut",
+  "name": "Coconut milk, canned",
+  "aisle": "x",
+  "gramsPerCup": 240,
+  "gramsEach": 400,
+  "flags": "",
+  "kcalPer100g": 197,
+  "proteinPer100g": 2.02,
+  "fdcId": "170173",
+  "typicalPrice": {
+   "price": 2.49,
+   "grams": 400,
+   "perLb": false
+  }
+ },
+ {
+  "id": "pineapple",
+  "name": "Pineapple, canned in juice",
+  "aisle": "x",
+  "gramsPerCup": 181,
+  "gramsEach": 567,
+  "flags": "",
+  "kcalPer100g": 60,
+  "proteinPer100g": 0.42,
+  "fdcId": "169126",
+  "typicalPrice": {
+   "price": 1.99,
+   "grams": 567,
+   "perLb": false
+  }
+ },
+ {
+  "id": "raisins",
+  "name": "Raisins",
+  "aisle": "x",
+  "gramsPerCup": 150,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 299,
+  "proteinPer100g": 3.3,
+  "fdcId": "168165",
+  "typicalPrice": {
+   "price": 3.49,
+   "grams": 340,
+   "perLb": false
+  }
+ },
+ {
+  "id": "olives",
+  "name": "Black olives",
+  "aisle": "x",
+  "gramsPerCup": 135,
+  "gramsEach": 4,
+  "flags": "",
+  "kcalPer100g": 116,
+  "proteinPer100g": 0.84,
+  "fdcId": "169094",
+  "typicalPrice": {
+   "price": 1.99,
+   "grams": 170,
+   "perLb": false
+  }
+ },
+ {
+  "id": "salsa",
+  "name": "Salsa",
+  "aisle": "x",
+  "gramsPerCup": 256,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 29,
+  "proteinPer100g": 1.52,
+  "fdcId": "174524",
+  "typicalPrice": {
+   "price": 3.49,
+   "grams": 450,
+   "perLb": false
+  }
+ },
+ {
+  "id": "hoisin",
+  "name": "Hoisin sauce",
+  "aisle": "x",
+  "gramsPerCup": 256,
+  "gramsEach": null,
+  "flags": "gs",
+  "kcalPer100g": 220,
+  "proteinPer100g": 3.31,
+  "fdcId": "172886",
+  "typicalPrice": {
+   "price": 3.49,
+   "grams": 240,
+   "perLb": false
+  }
+ },
+ {
+  "id": "oj",
+  "name": "Orange juice",
+  "aisle": "x",
+  "gramsPerCup": 248,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 45,
+  "proteinPer100g": 0.7,
+  "fdcId": "169098",
+  "typicalPrice": {
+   "price": 3.49,
+   "grams": 946,
+   "perLb": false
+  }
+ },
+ {
+  "id": "oil",
+  "name": "Cooking oil",
+  "aisle": "b",
+  "gramsPerCup": 218,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 884,
+  "proteinPer100g": 0,
+  "fdcId": "171413",
+  "typicalPrice": {
+   "price": 9.99,
+   "grams": 457,
+   "perLb": false
+  }
+ },
+ {
+  "id": "butter",
+  "name": "Butter",
+  "aisle": "b",
+  "gramsPerCup": 227,
+  "gramsEach": null,
+  "flags": "d",
+  "kcalPer100g": 717,
+  "proteinPer100g": 0.85,
+  "fdcId": "173410",
+  "typicalPrice": {
+   "price": 4.49,
+   "grams": 454,
+   "perLb": false
+  }
+ },
+ {
+  "id": "soy",
+  "name": "Soy sauce, low-sodium",
+  "aisle": "b",
+  "gramsPerCup": 256,
+  "gramsEach": null,
+  "flags": "gs",
+  "kcalPer100g": 53,
+  "proteinPer100g": 8.14,
+  "fdcId": "174277",
+  "typicalPrice": {
+   "price": 2.99,
+   "grams": 300,
+   "perLb": false
+  }
+ },
+ {
+  "id": "flour",
+  "name": "flour",
+  "aisle": "b",
+  "gramsPerCup": 125,
+  "gramsEach": null,
+  "flags": "g",
+  "kcalPer100g": 364,
+  "proteinPer100g": 10.3,
+  "fdcId": "168894",
+  "typicalPrice": null
+ },
+ {
+  "id": "honey",
+  "name": "honey",
+  "aisle": "b",
+  "gramsPerCup": 340,
+  "gramsEach": null,
+  "flags": "y",
+  "kcalPer100g": 304,
+  "proteinPer100g": 0.3,
+  "fdcId": "169640",
+  "typicalPrice": null
+ },
+ {
+  "id": "worc",
+  "name": "Worcestershire sauce",
+  "aisle": "b",
+  "gramsPerCup": 270,
+  "gramsEach": null,
+  "flags": "f",
+  "kcalPer100g": 77,
+  "proteinPer100g": 0,
+  "fdcId": "171610",
+  "typicalPrice": null
+ },
+ {
+  "id": "sp",
+  "name": "",
+  "aisle": "b",
+  "gramsPerCup": null,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 0,
+  "proteinPer100g": 0,
+  "fdcId": null,
+  "typicalPrice": null
+ },
+ {
+  "id": "cream",
+  "name": "Heavy cream",
+  "aisle": "f",
+  "gramsPerCup": 238,
+  "gramsEach": null,
+  "flags": "d",
+  "kcalPer100g": 340,
+  "proteinPer100g": 2.84,
+  "fdcId": "170859",
+  "typicalPrice": {
+   "price": 3.99,
+   "grams": 473,
+   "perLb": false
+  }
+ },
+ {
+  "id": "creamch",
+  "name": "Cream cheese",
+  "aisle": "f",
+  "gramsPerCup": 232,
+  "gramsEach": null,
+  "flags": "d",
+  "kcalPer100g": 350,
+  "proteinPer100g": 6.15,
+  "fdcId": "173418",
+  "typicalPrice": {
+   "price": 2.49,
+   "grams": 227,
+   "perLb": false
+  }
+ },
+ {
+  "id": "sugar",
+  "name": "brown sugar",
+  "aisle": "b",
+  "gramsPerCup": 220,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 380,
+  "proteinPer100g": 0.12,
+  "fdcId": "168833",
+  "typicalPrice": null
+ },
+ {
+  "id": "wbean",
+  "name": "White beans, canned",
+  "aisle": "p",
+  "gramsPerCup": 179,
+  "gramsEach": 250,
+  "flags": "",
+  "kcalPer100g": 114,
+  "proteinPer100g": 7.26,
+  "fdcId": "175204",
+  "typicalPrice": {
+   "price": 1.25,
+   "grams": 250,
+   "perLb": false
+  }
+ },
+ {
+  "id": "rnoodle",
+  "name": "Rice noodles, dry",
+  "aisle": "s",
+  "gramsPerCup": null,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 364,
+  "proteinPer100g": 5.95,
+  "fdcId": "169742",
+  "typicalPrice": {
+   "price": 2.99,
+   "grams": 397,
+   "perLb": false
+  }
+ },
+ {
+  "id": "brownrice",
+  "name": "Brown rice, dry",
+  "aisle": "s",
+  "gramsPerCup": 185,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 367,
+  "proteinPer100g": 7.54,
+  "fdcId": "169703",
+  "typicalPrice": {
+   "price": 2.49,
+   "grams": 907,
+   "perLb": false
+  }
+ },
+ {
+  "id": "quinoa",
+  "name": "Quinoa",
+  "aisle": "s",
+  "gramsPerCup": 170,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 368,
+  "proteinPer100g": 14.1,
+  "fdcId": "168874",
+  "typicalPrice": {
+   "price": 4.49,
+   "grams": 454,
+   "perLb": false
+  }
+ },
+ {
+  "id": "barley",
+  "name": "Pearl barley",
+  "aisle": "s",
+  "gramsPerCup": 200,
+  "gramsEach": null,
+  "flags": "g",
+  "kcalPer100g": 352,
+  "proteinPer100g": 9.91,
+  "fdcId": "170284",
+  "typicalPrice": {
+   "price": 2.29,
+   "grams": 454,
+   "perLb": false
+  }
+ },
+ {
+  "id": "bulgur",
+  "name": "Bulgur",
+  "aisle": "s",
+  "gramsPerCup": 140,
+  "gramsEach": null,
+  "flags": "g",
+  "kcalPer100g": 342,
+  "proteinPer100g": 12.3,
+  "fdcId": "170688",
+  "typicalPrice": {
+   "price": 3.99,
+   "grams": 680,
+   "perLb": false
+  }
+ },
+ {
+  "id": "cornmeal",
+  "name": "Cornmeal or polenta",
+  "aisle": "s",
+  "gramsPerCup": 157,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 370,
+  "proteinPer100g": 7.11,
+  "fdcId": "168867",
+  "typicalPrice": {
+   "price": 2.49,
+   "grams": 680,
+   "perLb": false
+  }
+ },
+ {
+  "id": "ftort",
+  "name": "Flour tortillas, 8-inch",
+  "aisle": "s",
+  "gramsPerCup": null,
+  "gramsEach": 49,
+  "flags": "g",
+  "kcalPer100g": 306,
+  "proteinPer100g": 8.2,
+  "fdcId": "175037",
+  "typicalPrice": {
+   "price": 2.99,
+   "grams": 490,
+   "perLb": false
+  }
+ },
+ {
+  "id": "bread",
+  "name": "French or sourdough bread",
+  "aisle": "s",
+  "gramsPerCup": null,
+  "gramsEach": null,
+  "flags": "g",
+  "kcalPer100g": 272,
+  "proteinPer100g": 10.8,
+  "fdcId": "172675",
+  "typicalPrice": {
+   "price": 2.99,
+   "grams": 454,
+   "perLb": false
+  }
+ },
+ {
+  "id": "sweetpot",
+  "name": "Sweet potatoes",
+  "aisle": "s",
+  "gramsPerCup": 133,
+  "gramsEach": 200,
+  "flags": "",
+  "kcalPer100g": 86,
+  "proteinPer100g": 1.57,
+  "fdcId": "168482",
+  "typicalPrice": {
+   "price": 1.49,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "bokchoy",
+  "name": "Bok choy",
+  "aisle": "v",
+  "gramsPerCup": 70,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 13,
+  "proteinPer100g": 1.5,
+  "fdcId": "170390",
+  "typicalPrice": {
+   "price": 2.49,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "cauli",
+  "name": "Cauliflower",
+  "aisle": "v",
+  "gramsPerCup": 107,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 25,
+  "proteinPer100g": 1.92,
+  "fdcId": "169986",
+  "typicalPrice": {
+   "price": 1.99,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "asparagus",
+  "name": "Asparagus",
+  "aisle": "v",
+  "gramsPerCup": 134,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 20,
+  "proteinPer100g": 2.2,
+  "fdcId": "168389",
+  "typicalPrice": {
+   "price": 3.49,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "bsprout",
+  "name": "Brussels sprouts",
+  "aisle": "v",
+  "gramsPerCup": 88,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 43,
+  "proteinPer100g": 3.38,
+  "fdcId": "170383",
+  "typicalPrice": {
+   "price": 2.99,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "squash",
+  "name": "Butternut squash",
+  "aisle": "v",
+  "gramsPerCup": 140,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 45,
+  "proteinPer100g": 1,
+  "fdcId": "169295",
+  "typicalPrice": {
+   "price": 1.49,
+   "grams": 453.6,
+   "perLb": true
+  }
+ },
+ {
+  "id": "snowpea",
+  "name": "Snow peas",
+  "aisle": "v",
+  "gramsPerCup": 98,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 42,
+  "proteinPer100g": 2.8,
+  "fdcId": "170010",
+  "typicalPrice": {
+   "price": 3.49,
+   "grams": 227,
+   "perLb": false
+  }
+ },
+ {
+  "id": "mango",
+  "name": "Mangoes",
+  "aisle": "v",
+  "gramsPerCup": 165,
+  "gramsEach": 200,
+  "flags": "",
+  "kcalPer100g": 60,
+  "proteinPer100g": 0.82,
+  "fdcId": "169910",
+  "typicalPrice": {
+   "price": 1.25,
+   "grams": 200,
+   "perLb": false
+  }
+ },
+ {
+  "id": "queso",
+  "name": "Queso fresco",
+  "aisle": "f",
+  "gramsPerCup": 122,
+  "gramsEach": null,
+  "flags": "d",
+  "kcalPer100g": 299,
+  "proteinPer100g": 18.1,
+  "fdcId": "172223",
+  "typicalPrice": {
+   "price": 3.99,
+   "grams": 283,
+   "perLb": false
+  }
+ },
+ {
+  "id": "goat",
+  "name": "Goat cheese, soft",
+  "aisle": "f",
+  "gramsPerCup": null,
+  "gramsEach": null,
+  "flags": "d",
+  "kcalPer100g": 264,
+  "proteinPer100g": 18.5,
+  "fdcId": "173435",
+  "typicalPrice": {
+   "price": 3.49,
+   "grams": 113,
+   "perLb": false
+  }
+ },
+ {
+  "id": "swiss",
+  "name": "Swiss cheese",
+  "aisle": "f",
+  "gramsPerCup": 108,
+  "gramsEach": null,
+  "flags": "d",
+  "kcalPer100g": 393,
+  "proteinPer100g": 27,
+  "fdcId": "171251",
+  "typicalPrice": {
+   "price": 3.49,
+   "grams": 227,
+   "perLb": false
+  }
+ },
+ {
+  "id": "gyog",
+  "name": "Greek yogurt, plain nonfat",
+  "aisle": "f",
+  "gramsPerCup": 245,
+  "gramsEach": null,
+  "flags": "d",
+  "kcalPer100g": 59,
+  "proteinPer100g": 10.2,
+  "fdcId": "170894",
+  "typicalPrice": {
+   "price": 5.49,
+   "grams": 907,
+   "perLb": false
+  }
+ },
+ {
+  "id": "pb",
+  "name": "Peanut butter",
+  "aisle": "x",
+  "gramsPerCup": 258,
+  "gramsEach": null,
+  "flags": "n",
+  "kcalPer100g": 598,
+  "proteinPer100g": 22.2,
+  "fdcId": "174266",
+  "typicalPrice": {
+   "price": 2.49,
+   "grams": 454,
+   "perLb": false
+  }
+ },
+ {
+  "id": "cashew",
+  "name": "Cashews",
+  "aisle": "x",
+  "gramsPerCup": 137,
+  "gramsEach": null,
+  "flags": "n",
+  "kcalPer100g": 553,
+  "proteinPer100g": 18.2,
+  "fdcId": "170162",
+  "typicalPrice": {
+   "price": 4.99,
+   "grams": 227,
+   "perLb": false
+  }
+ },
+ {
+  "id": "peanut",
+  "name": "Peanuts",
+  "aisle": "x",
+  "gramsPerCup": 146,
+  "gramsEach": null,
+  "flags": "n",
+  "kcalPer100g": 567,
+  "proteinPer100g": 25.8,
+  "fdcId": "172430",
+  "typicalPrice": {
+   "price": 2.99,
+   "grams": 454,
+   "perLb": false
+  }
+ },
+ {
+  "id": "sesame",
+  "name": "sesame seeds",
+  "aisle": "b",
+  "gramsPerCup": 144,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 573,
+  "proteinPer100g": 17.7,
+  "fdcId": "170150",
+  "typicalPrice": null
+ },
+ {
+  "id": "cstarch",
+  "name": "cornstarch",
+  "aisle": "b",
+  "gramsPerCup": 128,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 381,
+  "proteinPer100g": 0.26,
+  "fdcId": "169698",
+  "typicalPrice": null
+ },
+ {
+  "id": "mustard",
+  "name": "Dijon mustard",
+  "aisle": "b",
+  "gramsPerCup": 249,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 60,
+  "proteinPer100g": 3.74,
+  "fdcId": "172234",
+  "typicalPrice": null
+ },
+ {
+  "id": "sesoil",
+  "name": "sesame oil",
+  "aisle": "b",
+  "gramsPerCup": 218,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 884,
+  "proteinPer100g": 0,
+  "fdcId": "171016",
+  "typicalPrice": null
+ },
+ {
+  "id": "bacon",
+  "name": "Bacon",
+  "aisle": "p",
+  "gramsPerCup": null,
+  "gramsEach": 28,
+  "flags": "mk",
+  "kcalPer100g": 393,
+  "proteinPer100g": 13.7,
+  "fdcId": "168277",
+  "typicalPrice": {
+   "price": 5.99,
+   "grams": 454,
+   "perLb": false
+  }
+ },
+ {
+  "id": "jack",
+  "name": "Monterey or pepper jack",
+  "aisle": "f",
+  "gramsPerCup": 113,
+  "gramsEach": null,
+  "flags": "d",
+  "kcalPer100g": 373,
+  "proteinPer100g": 24.5,
+  "fdcId": "170844",
+  "typicalPrice": {
+   "price": 3.49,
+   "grams": 227,
+   "perLb": false
+  }
+ },
+ {
+  "id": "fsauce",
+  "name": "Fish sauce",
+  "aisle": "x",
+  "gramsPerCup": 288,
+  "gramsEach": null,
+  "flags": "f",
+  "kcalPer100g": 35,
+  "proteinPer100g": 5.06,
+  "fdcId": "174531",
+  "typicalPrice": null
+ },
+ {
+  "id": "oyster",
+  "name": "Oyster sauce",
+  "aisle": "x",
+  "gramsPerCup": 288,
+  "gramsEach": null,
+  "flags": "hg",
+  "kcalPer100g": 51,
+  "proteinPer100g": 1.35,
+  "fdcId": "174529",
+  "typicalPrice": null
+ },
+ {
+  "id": "mayo",
+  "name": "Light mayonnaise",
+  "aisle": "f",
+  "gramsPerCup": 240,
+  "gramsEach": null,
+  "flags": "e",
+  "kcalPer100g": 238,
+  "proteinPer100g": 0.37,
+  "fdcId": "173594",
+  "typicalPrice": null
+ },
+ {
+  "id": "sprout",
+  "name": "Bean sprouts",
+  "aisle": "v",
+  "gramsPerCup": 104,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 30,
+  "proteinPer100g": 3.04,
+  "fdcId": "169957",
+  "typicalPrice": {
+   "price": 1.99,
+   "grams": 340,
+   "perLb": false
+  }
+ },
+ {
+  "id": "rwine",
+  "name": "Red wine",
+  "aisle": "x",
+  "gramsPerCup": 236,
+  "gramsEach": null,
+  "flags": "a",
+  "kcalPer100g": 85,
+  "proteinPer100g": 0.07,
+  "fdcId": "173190",
+  "typicalPrice": {
+   "price": 7.99,
+   "grams": 750,
+   "perLb": false
+  }
+ },
+ {
+  "id": "cottage",
+  "name": "Low-fat cottage cheese",
+  "aisle": "f",
+  "gramsPerCup": 226,
+  "gramsEach": null,
+  "flags": "d",
+  "kcalPer100g": 72,
+  "proteinPer100g": 12.4,
+  "fdcId": "173417",
+  "typicalPrice": {
+   "price": 2.99,
+   "grams": 454,
+   "perLb": false
+  }
+ },
+ {
+  "id": "tahini",
+  "name": "Tahini",
+  "aisle": "x",
+  "gramsPerCup": 240,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 595,
+  "proteinPer100g": 17,
+  "fdcId": "170189",
+  "typicalPrice": {
+   "price": 5.49,
+   "grams": 454,
+   "perLb": false
+  }
+ },
+ {
+  "id": "maple",
+  "name": "Maple syrup",
+  "aisle": "x",
+  "gramsPerCup": 315,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 260,
+  "proteinPer100g": 0.04,
+  "fdcId": "169661",
+  "typicalPrice": {
+   "price": 6.99,
+   "grams": 354,
+   "perLb": false
+  }
+ },
+ {
+  "id": "pesto",
+  "name": "Basil pesto",
+  "aisle": "x",
+  "gramsPerCup": 252,
+  "gramsEach": null,
+  "flags": "dn",
+  "kcalPer100g": 426,
+  "proteinPer100g": 5,
+  "fdcId": "171580",
+  "typicalPrice": {
+   "price": 3.49,
+   "grams": 190,
+   "perLb": false
+  }
+ },
+ {
+  "id": "arti",
+  "name": "Artichoke hearts, canned",
+  "aisle": "x",
+  "gramsPerCup": 168,
+  "gramsEach": 240,
+  "flags": "",
+  "kcalPer100g": 53,
+  "proteinPer100g": 2.89,
+  "fdcId": "168386",
+  "typicalPrice": {
+   "price": 2.99,
+   "grams": 240,
+   "perLb": false
+  }
+ },
+ {
+  "id": "pinenut",
+  "name": "Pine nuts",
+  "aisle": "x",
+  "gramsPerCup": 135,
+  "gramsEach": null,
+  "flags": "n",
+  "kcalPer100g": 673,
+  "proteinPer100g": 13.7,
+  "fdcId": "170591",
+  "typicalPrice": {
+   "price": 4.49,
+   "grams": 57,
+   "perLb": false
+  }
+ },
+ {
+  "id": "srir",
+  "name": "Sriracha",
+  "aisle": "x",
+  "gramsPerCup": 312,
+  "gramsEach": null,
+  "flags": "",
+  "kcalPer100g": 93,
+  "proteinPer100g": 1.93,
+  "fdcId": "171186",
+  "typicalPrice": null
+ }
+]

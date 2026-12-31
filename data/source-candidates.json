@@ -1,0 +1,205 @@
+[
+ {
+  "key": "gb",
+  "name": "Go-To Chicken Breast, RecipeTin Eats",
+  "url": "https://www.recipetineats.com/chicken-breast-recipe/",
+  "stars": 4.91,
+  "votes": 120
+ },
+ {
+  "key": "bib",
+  "name": "Bibimbap, RecipeTin Eats",
+  "url": "https://www.recipetineats.com/bibimbap/",
+  "stars": 4.99,
+  "votes": 100
+ },
+ {
+  "key": "bts",
+  "name": "BBQ Tofu Sliders, Budget Bytes",
+  "url": "https://www.budgetbytes.com/bbq-tofu-sliders/",
+  "stars": 4.67,
+  "votes": 63
+ },
+ {
+  "key": "cpb",
+  "name": "Cheesy Pinto Beans, Budget Bytes",
+  "url": "https://www.budgetbytes.com/cheesy-pinto-beans/",
+  "stars": 4.91,
+  "votes": 93
+ },
+ {
+  "key": "bbq",
+  "name": "Hearty Black Bean Quesadillas, Budget Bytes",
+  "url": "https://www.budgetbytes.com/hearty-black-bean-quesadillas/",
+  "stars": 4.74,
+  "votes": 311
+ },
+ {
+  "key": "ssn",
+  "name": "Spicy Sriracha Noodles, Budget Bytes",
+  "url": "https://www.budgetbytes.com/spicy-noodles/",
+  "stars": 4.87,
+  "votes": 353
+ },
+ {
+  "key": "rwb",
+  "name": "Rosemary Garlic White Bean Soup, Budget Bytes",
+  "url": "https://www.budgetbytes.com/easy-rosemary-garlic-white-bean-soup/",
+  "stars": 4.79,
+  "votes": 190
+ },
+ {
+  "key": "cab",
+  "name": "Cabbage Soup, Budget Bytes",
+  "url": "https://www.budgetbytes.com/can-eat-cabbage-soup/",
+  "stars": 4.86,
+  "votes": 134
+ },
+ {
+  "key": "epc",
+  "name": "Eggplant Pasta Casserole, Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/vegetarian-eggplant-pasta-casserole/",
+  "stars": 5.0,
+  "votes": 111
+ },
+ {
+  "key": "pys",
+  "name": "Pasta with Yogurt Sauce, Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/pasta-yogurt-sauce/",
+  "stars": 5.0,
+  "votes": 110
+ },
+ {
+  "key": "vgb",
+  "name": "Vegetarian Gyro Bowl, Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/vegetarian-gyro-bowl/",
+  "stars": 5.0,
+  "votes": 72
+ },
+ {
+  "key": "fgb",
+  "name": "Farro Grain Bowl, Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/farro-grain-bowl/",
+  "stars": 5.0,
+  "votes": 97
+ },
+ {
+  "key": "bqs",
+  "name": "Black Bean Quinoa Salad, Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/southwest-quinoa-salad/",
+  "stars": 5.0,
+  "votes": 63
+ },
+ {
+  "key": "tbr",
+  "name": "Tomato Rice, Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/mediterranean-tomato-brown-rice-pilaf/",
+  "stars": 5.0,
+  "votes": 83
+ },
+ {
+  "key": "lrs",
+  "name": "Lemon Rice Soup, Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/vegetarian-lemon-rice-soup/",
+  "stars": 5.0,
+  "votes": 400
+ },
+ {
+  "key": "cns",
+  "name": "Chickpea Noodle Soup, Feel Good Foodie",
+  "url": "https://feelgoodfoodie.net/recipe/vegetarian-chickpea-pasta-soup/",
+  "stars": 5.0,
+  "votes": 351
+ },
+ {
+  "key": "spg",
+  "name": "Easy Spaghetti, Lil' Luna",
+  "url": "https://lilluna.com/spaghetti-recipe/",
+  "stars": 5.0,
+  "votes": 368
+ },
+ {
+  "key": "chl",
+  "name": "Easy Chili, Lil' Luna",
+  "url": "https://lilluna.com/best-chili-recipe/",
+  "stars": 5.0,
+  "votes": 83
+ },
+ {
+  "key": "tcs",
+  "name": "Taco Casserole, Lil' Luna",
+  "url": "https://lilluna.com/taco-casserole-recipe/",
+  "stars": 4.97,
+  "votes": 248
+ },
+ {
+  "key": "spc",
+  "name": "Spaghetti Casserole, Lil' Luna",
+  "url": "https://lilluna.com/spaghetti-casserole/",
+  "stars": 5.0,
+  "votes": 142
+ },
+ {
+  "key": "hbc",
+  "name": "Hamburger Casserole, Lil' Luna",
+  "url": "https://lilluna.com/hamburger-casserole/",
+  "stars": 4.92,
+  "votes": 68
+ },
+ {
+  "key": "stm",
+  "name": "Steak Marinade, Lil' Luna",
+  "url": "https://lilluna.com/steak-marinade-recipe/",
+  "stars": 4.97,
+  "votes": 82
+ },
+ {
+  "key": "stew",
+  "name": "Slow Cooker Beef Stew, Lil' Luna",
+  "url": "https://lilluna.com/slow-cooker-beef-stew/",
+  "stars": 5.0,
+  "votes": 99
+ },
+ {
+  "key": "cht",
+  "name": "Chicken Tacos, Lil' Luna",
+  "url": "https://lilluna.com/chicken-tacos-recipe/",
+  "stars": 5.0,
+  "votes": 85
+ },
+ {
+  "key": "cen",
+  "name": "Cheese Enchiladas, Lil' Luna",
+  "url": "https://lilluna.com/red-cheese-enchiladas-recipe/",
+  "stars": 4.96,
+  "votes": 771
+ },
+ {
+  "key": "caf",
+  "name": "Cafe Rio Chicken, Lil' Luna",
+  "url": "https://lilluna.com/cafe-rio-shredded-chicken/",
+  "stars": 5.0,
+  "votes": 117
+ },
+ {
+  "key": "ben",
+  "name": "Beef Enchiladas, Lil' Luna",
+  "url": "https://lilluna.com/beef-enchiladas/",
+  "stars": 4.93,
+  "votes": 79
+ },
+ {
+  "key": "cqs",
+  "name": "Chicken Quesadillas, Lil' Luna",
+  "url": "https://lilluna.com/chicken-quesadillas/",
+  "stars": 4.98,
+  "votes": 313
+ },
+ {
+  "key": "bbg",
+  "name": "Beef Bourguignon, Spend with Pennies",
+  "url": "https://www.spendwithpennies.com/beef-bourguignon-recipe/",
+  "stars": 4.96,
+  "votes": 148
+ }
+]
