@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#5d3a1a"/>
+  <g stroke="#fdf6ee" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Fork tines -->
+    <line x1="172" y1="112" x2="172" y2="216"/>
+    <line x1="208" y1="112" x2="208" y2="216"/>
+    <line x1="244" y1="112" x2="244" y2="216"/>
+    <!-- Fork neck -->
+    <path d="M172 216 Q172 256 208 256 Q244 256 244 216"/>
+    <!-- Fork handle -->
+    <line x1="208" y1="256" x2="208" y2="400"/>
+    <!-- Knife blade -->
+    <path d="M308 112 Q348 112 348 200 Q348 240 308 256"/>
+    <!-- Knife handle -->
+    <line x1="308" y1="256" x2="308" y2="400"/>
+  </g>
+</svg>
