@@ -22,7 +22,8 @@ ROOT = Path(__file__).parent.parent
 
 # On Railway: set PLANNER_PERSIST=/mnt/planner and mount a volume there.
 # Locally: defaults to the project root (no change in behaviour).
-_PERSIST = Path(os.environ.get("PLANNER_PERSIST", str(ROOT)))
+_persist_val = os.environ.get("PLANNER_PERSIST", "").strip()
+_PERSIST = Path(_persist_val) if _persist_val else ROOT
 RUNS = _PERSIST / "runs"
 DATA = _PERSIST / "data"
 

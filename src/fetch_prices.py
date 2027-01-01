@@ -17,7 +17,8 @@ from bs4 import BeautifulSoup
 ROOT = Path(__file__).parent.parent
 SKILL_PATH = ROOT / ".claude" / "skills" / "read-circulars" / "SKILL.md"
 
-_PERSIST = Path(os.environ.get("PLANNER_PERSIST", str(ROOT)))
+_persist_val = os.environ.get("PLANNER_PERSIST", "").strip()
+_PERSIST = Path(_persist_val) if _persist_val else ROOT
 RUNS = _PERSIST / "runs"
 DATA = _PERSIST / "data"
 
