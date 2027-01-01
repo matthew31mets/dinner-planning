@@ -1473,7 +1473,18 @@ function openRecipe(title) {
   try {
     const runs = await fetch('/api/runs').then(r => r.json());
     if (!runs.latest) {
-      $('plan-content').innerHTML = '<div class="err-banner">No plans found. Run the pipeline first.</div>';
+      $('plan-content').innerHTML = `
+        <div style="text-align:center;padding:48px 24px">
+          <div style="font-size:2.5rem;margin-bottom:12px">🍽️</div>
+          <div style="font-family:var(--font-serif);font-size:1.1rem;font-weight:700;color:var(--brown-800);margin-bottom:8px">No plan yet</div>
+          <div style="font-size:.84rem;color:var(--brown-600);max-width:280px;margin:0 auto 20px">
+            Tap <strong>New Week</strong> to fetch this week's store prices and build your plan.
+          </div>
+          <button class="btn btn-brown" onclick="document.getElementById('btn-new-week').click()">
+            <svg class="icon icon-sm" style="stroke:#fff" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="12" y1="14" x2="12" y2="18"/><line x1="10" y1="16" x2="14" y2="16"/></svg>
+            New Week
+          </button>
+        </div>`;
       return;
     }
     runSelect.innerHTML = runs.runs.map(r => {
