@@ -156,6 +156,7 @@ async def refresh_prices(run_date: str):
                     run_date,
                     on_store_start=on_start,
                     on_store_done=on_done,
+                    max_workers=8,
                 )
             except Exception as exc:
                 loop.call_soon_threadsafe(queue.put_nowait, {"type": "error", "message": str(exc)})
