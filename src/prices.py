@@ -14,6 +14,22 @@ CAN_FOODS = {
     "wchestnut", "clam",
 }
 
+# Foods excluded from per-piece pricing even if they have gramsEach. Ports PIECE exclusion from eng.js:65.
+_PIECE_EXCLUDED = {
+    "stirfry", "mixveg", "cornbread", "celery", "lettuce",
+    "carrot", "scallion", "garlic", "cherrytom", "leek",
+}
+
+
+def _is_piece(food_id: str, food: dict) -> bool:
+    """True if the food is bought by the piece when sold by weight. Ports PIECE() from eng.js:65."""
+    if food_id in _PIECE_EXCLUDED:
+        return False
+    grams_each = food.get("gramsEach")
+    if not grams_each:
+        return False
+    return food_id == "tofu" or food.get("aisle", "") in ("v", "s")
+
 
 def _is_live(offer: dict, date: str) -> bool:
     """True if offer has not expired. Ports live() from base.v6.html:255."""
@@ -94,7 +110,7 @@ def portion_cost(food_id: str, offer: dict, foods: dict) -> float:
     return portion / pkg * offer["price"]
 
 
-def item_cost(food_id: str, grams_needed: float, offer: dict) -> float:
+def item_cost(food_id: str, grams_needed: float, offer: dict, foods: dict = None) -> float:
     """Cost to buy enough of a food to satisfy grams_needed.
 
     Ports due()/got() from eng.js:69-73.
@@ -102,7 +118,15 @@ def item_cost(food_id: str, grams_needed: float, offer: dict) -> float:
     if not offer or offer.get("price", 0) == 0:
         return 0.0
 
+    food = foods.get(food_id, {}) if foods else {}
+
     if offer.get("perLb"):
+        # Produce/starches sold by the piece: round up to whole items. Ports PIECE() from eng.js:65.
+        if food.get("aisle") != "p" and _is_piece(food_id, food):
+            grams_each = food["gramsEach"]
+            n = max(1, math.ceil(grams_needed / grams_each - 0.1))
+            return n * grams_each / 453.6 * offer["price"]
+        # Everything else: round up to whole lbs
         lbs = math.ceil(grams_needed / 453.6 - 0.06)
         return max(1, lbs) * offer["price"]
 

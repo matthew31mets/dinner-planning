@@ -1,7 +1,7 @@
 from src.prices import resolve_offer, portion_cost
 from src.calories import cook_recipe
 from src.filters import is_meatless
-from src.cart import cart_cost
+from src.cart import cart_cost, BASIC
 
 FISH_FOODS = {"salmon", "cod", "tunast", "shrimp", "scallop"}
 RAW_MEAT_FOODS = {
@@ -50,16 +50,16 @@ def _extra_cost(
     current = cart_cost(store_map, week, cooked, foods)
     new = cart_cost(store_map, [*week, candidate], cooked, foods)
     cuisine_penalty = 1.5 * sum(1 for m in week if m["cuisine"] == candidate["cuisine"])
+    # Prototype uses Object.keys(need([m])): unique food_ids that are non-optional and in EST (have typicalPrice).
+    need_ids = {
+        ing["food"]
+        for ing in candidate["ingredients"]
+        if not ing.get("optional") and foods.get(ing["food"], {}).get("typicalPrice")
+    }
     est_penalty = 0.75 * sum(
-        1 for ing in candidate["ingredients"]
-        if ing["counted"]
-        and resolve_offer(store_map, ing["food"], foods).get("kind") == "est"
-        and not any(
-            ing["food"] == i["food"]
-            for m in week
-            for i in m["ingredients"]
-            if i["counted"]
-        )
+        1 for food_id in need_ids
+        if food_id not in BASIC
+        and resolve_offer(store_map, food_id, foods).get("kind") == "est"
     )
     return new - current + cuisine_penalty + est_penalty
 
@@ -72,7 +72,7 @@ def _pick_next(
     foods: dict,
 ):
     """Pick the cheapest-to-add next dinner. Ports pickNext() from ui.js:79."""
-    proteins = list({r["main"] for r in candidates})
+    proteins = list(dict.fromkeys(r["main"] for r in candidates))
     ranked = rank_proteins(store_map, foods, proteins)
     for cap in range(2, 8):
         for protein in ranked:

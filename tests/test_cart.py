@@ -1,4 +1,4 @@
-from src.cart import build_cart, cart_cost, are_same_product
+from src.cart import build_cart, cart_cost, are_same_product, BASIC
 from src.calories import cook_recipe
 from src.filters import filter_recipes
 from src.prices import build_offer_map, resolve_offer, item_cost
@@ -44,7 +44,8 @@ def test_cart_total_matches_manual_sum(stores, recipes, foods, default_household
     cart = build_cart(week, cooked, foods)
     total = cart_cost(shoprite, week, cooked, foods)
     manual = sum(
-        item_cost(line["food_id"], line["grams"], resolve_offer(shoprite, line["food_id"], foods))
+        item_cost(line["food_id"], line["grams"], resolve_offer(shoprite, line["food_id"], foods), foods)
         for line in cart
+        if line["food_id"] not in BASIC
     )
     assert abs(total - manual) < 0.01

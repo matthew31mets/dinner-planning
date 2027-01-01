@@ -1,6 +1,9 @@
 import re
 from src.prices import resolve_offer, item_cost
 
+# Pantry basics excluded from the cart total (shown but not counted). Ports BASIC from ui.js:2.
+BASIC = {"oil", "butter", "soy"}
+
 # Foods where all uses go on one line regardless of variety description.
 _ONE_ALWAYS = {"egg", "tofu", "sweetpot", "shrimp"}
 
@@ -161,9 +164,13 @@ def build_cart(week: list, cooked: dict, foods: dict) -> list:
 
 
 def cart_cost(store_map: dict, week: list, cooked: dict, foods: dict) -> float:
-    """Total priced cart cost for one store. Ports cost() from ui.js:69."""
+    """Total priced cart cost for one store, excluding BASIC pantry items.
+
+    Ports cost() from ui.js:69.
+    """
     cart = build_cart(week, cooked, foods)
     return sum(
-        item_cost(line["food_id"], line["grams"], resolve_offer(store_map, line["food_id"], foods))
+        item_cost(line["food_id"], line["grams"], resolve_offer(store_map, line["food_id"], foods), foods)
         for line in cart
+        if line["food_id"] not in BASIC
     )
