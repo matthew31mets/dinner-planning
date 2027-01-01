@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: dinner-planning
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn src.server:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: PLANNER_PERSIST
+        value: /mnt/planner
+    disk:
+      name: planner-data
+      mountPath: /mnt/planner
+      sizeGB: 1
