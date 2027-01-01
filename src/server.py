@@ -203,7 +203,11 @@ async def refresh_prices(run_date: str):
         thread_future = loop.run_in_executor(None, run_all)
 
         while True:
-            item = await queue.get()
+            try:
+                item = await asyncio.wait_for(queue.get(), timeout=15.0)
+            except asyncio.TimeoutError:
+                yield ": keep-alive\n\n"
+                continue
             if item is SENTINEL:
                 break
             yield sse(item)
