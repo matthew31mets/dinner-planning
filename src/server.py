@@ -53,6 +53,11 @@ def _seed_persistent_dir():
         except Exception:
             pass
 
+    try:
+        db.restore_runs(RUNS)
+    except Exception:
+        pass
+
 
 # ── Helpers ──────────────────────────────────────────────────────────────────
 
@@ -66,6 +71,11 @@ def _latest_run() -> str | None:
 
 def _load_plan(run_date: str) -> dict:
     path = RUNS / run_date / "comparison.json"
+    if not path.exists():
+        try:
+            db.restore_runs(RUNS)
+        except Exception:
+            pass
     if not path.exists():
         raise HTTPException(404, f"No plan for {run_date}")
     with open(path) as f:
@@ -83,6 +93,19 @@ async def _run_pipeline(run_date: str) -> tuple[bool, str]:
     return proc.returncode == 0, out.decode("utf-8", errors="replace")
 
 
+async def _run_and_save(run_date: str) -> tuple[bool, str]:
+    ok, out = await _run_pipeline(run_date)
+    if ok:
+        comp_path = RUNS / run_date / "comparison.json"
+        if comp_path.exists():
+            try:
+                with open(comp_path) as f:
+                    db.save_run(run_date, json.load(f))
+            except Exception:
+                pass
+    return ok, out
+
+
 # ── API routes ────────────────────────────────────────────────────────────────
 
 @app.get("/api/recipes")
@@ -93,10 +116,12 @@ def get_recipes():
 
 @app.get("/api/runs")
 def list_runs():
-    dates = sorted(
-        (d.name for d in RUNS.iterdir() if d.is_dir() and (d / "comparison.json").exists()),
-        reverse=True,
-    )
+    local = {d.name for d in RUNS.iterdir() if d.is_dir() and (d / "comparison.json").exists()}
+    try:
+        remote = set(db.list_run_dates())
+    except Exception:
+        remote = set()
+    dates = sorted(local | remote, reverse=True)
     return {"runs": dates, "latest": dates[0] if dates else None}
 
 
@@ -107,7 +132,7 @@ def get_plan(run_date: str):
 
 @app.post("/api/plan/{run_date}/refresh")
 async def refresh_plan(run_date: str):
-    ok, output = await _run_pipeline(run_date)
+    ok, output = await _run_and_save(run_date)
     if not ok:
         raise HTTPException(500, f"Pipeline failed: {output}")
     return _load_plan(run_date)
@@ -128,7 +153,7 @@ async def refresh_prices(run_date: str):
 
         yield sse({"type": "status", "message": "Running baseline pipeline…"})
 
-        ok, out = await _run_pipeline(run_date)
+        ok, out = await _run_and_save(run_date)
         if not ok:
             yield sse({"type": "error", "message": f"Pipeline failed: {out}"})
             return
@@ -185,8 +210,17 @@ async def refresh_prices(run_date: str):
 
         await thread_future
 
+        prices_dir = RUNS / run_date / "prices"
+        if prices_dir.exists():
+            for pf in prices_dir.glob("*.json"):
+                try:
+                    with open(pf) as f:
+                        db.save_price_file(run_date, pf.stem, json.load(f))
+                except Exception:
+                    pass
+
         yield sse({"type": "status", "message": "Running final pipeline…"})
-        ok, out = await _run_pipeline(run_date)
+        ok, out = await _run_and_save(run_date)
         if not ok:
             yield sse({"type": "error", "message": f"Final pipeline failed: {out}"})
             return
@@ -212,7 +246,7 @@ async def update_household(data: dict):
         json.dump(data, f, indent=2)
     latest = _latest_run()
     if latest:
-        ok, out = await _run_pipeline(latest)
+        ok, out = await _run_and_save(latest)
         if ok:
             return _load_plan(latest)
         raise HTTPException(500, f"Pipeline failed: {out}")

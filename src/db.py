@@ -1,11 +1,14 @@
 """
-Supabase client for recipes and meal ratings.
+Supabase client for recipes, meal ratings, and run persistence.
 Reads SUPABASE_URL and SUPABASE_KEY from environment variables.
 All functions degrade gracefully (return empty data) when credentials are absent.
 """
 
+import json
 import os
 import re
+from pathlib import Path
+
 import requests
 
 SUPABASE_URL = os.environ.get("SUPABASE_URL", "").rstrip("/")
@@ -116,3 +119,78 @@ def all_ratings() -> list:
     )
     resp.raise_for_status()
     return resp.json()
+
+
+# ── Run persistence ───────────────────────────────────────────────────────────
+
+def save_run(run_date: str, comparison: dict) -> None:
+    if not _ok():
+        return
+    requests.post(
+        f"{SUPABASE_URL}/rest/v1/run_plans",
+        headers=_headers("resolution=merge-duplicates,return=minimal"),
+        json={"run_date": run_date, "comparison": comparison},
+        timeout=20,
+    ).raise_for_status()
+
+
+def save_price_file(run_date: str, store_id: str, data: dict) -> None:
+    if not _ok():
+        return
+    requests.post(
+        f"{SUPABASE_URL}/rest/v1/run_prices",
+        headers=_headers("resolution=merge-duplicates,return=minimal"),
+        json={"run_date": run_date, "store_id": store_id, "data": data},
+        timeout=15,
+    ).raise_for_status()
+
+
+def list_run_dates() -> list:
+    if not _ok():
+        return []
+    resp = requests.get(
+        f"{SUPABASE_URL}/rest/v1/run_plans",
+        headers=_headers(),
+        params={"select": "run_date", "order": "run_date.desc"},
+        timeout=10,
+    )
+    resp.raise_for_status()
+    return [row["run_date"] for row in resp.json()]
+
+
+def restore_runs(runs_dir: Path) -> int:
+    """Write any runs stored in Supabase to local disk. Returns count of files written."""
+    if not _ok():
+        return 0
+
+    written = 0
+
+    resp = requests.get(
+        f"{SUPABASE_URL}/rest/v1/run_plans",
+        headers=_headers(),
+        params={"select": "run_date,comparison", "order": "run_date.desc"},
+        timeout=20,
+    )
+    resp.raise_for_status()
+    for row in resp.json():
+        path = runs_dir / row["run_date"] / "comparison.json"
+        if not path.exists():
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps(row["comparison"]), encoding="utf-8")
+            written += 1
+
+    resp = requests.get(
+        f"{SUPABASE_URL}/rest/v1/run_prices",
+        headers=_headers(),
+        params={"select": "run_date,store_id,data"},
+        timeout=20,
+    )
+    resp.raise_for_status()
+    for row in resp.json():
+        path = runs_dir / row["run_date"] / "prices" / f"{row['store_id']}.json"
+        if not path.exists():
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps(row["data"]), encoding="utf-8")
+            written += 1
+
+    return written
