@@ -158,7 +158,7 @@ def run_store_agent(
 
     messages = [{"role": "user", "content": prompt}]
 
-    for _ in range(20):
+    for _ in range(8):
         resp = client.messages.create(
             model="claude-haiku-4-5-20251001",
             system=skill_text,

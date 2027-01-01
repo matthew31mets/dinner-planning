@@ -1421,9 +1421,29 @@ function startPriceRefresh(runDate) {
     }
   };
   es.onerror = () => {
-    progSub.textContent = 'Connection lost.';
     es.close();
     btnPrices.disabled = false;
+    progSub.textContent = 'Connection dropped — prices may still be fetching in background.';
+    const retryBtn = document.createElement('button');
+    retryBtn.className = 'btn btn-brown btn-sm';
+    retryBtn.style.marginTop = '12px';
+    retryBtn.textContent = 'Refresh Plan';
+    retryBtn.onclick = async () => {
+      retryBtn.disabled = true;
+      retryBtn.textContent = 'Refreshing…';
+      try {
+        const res = await fetch(`/api/plan/${runDate}/refresh`, { method: 'POST' });
+        if (res.ok) {
+          plan = await res.json();
+          renderPlan(plan);
+          overlay.classList.remove('visible');
+        } else {
+          retryBtn.textContent = 'Not ready yet — try again';
+          retryBtn.disabled = false;
+        }
+      } catch { retryBtn.textContent = 'Try again'; retryBtn.disabled = false; }
+    };
+    progList.appendChild(retryBtn);
   };
 }
 
