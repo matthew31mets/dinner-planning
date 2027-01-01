@@ -547,6 +547,31 @@ body{
 hr.divider{border:none;border-top:1px solid var(--peach-light);margin:0}
 
 /* ══════════════════════════════════════════════════════════════════
+   RATINGS
+══════════════════════════════════════════════════════════════════ */
+.rate-form{background:var(--cream);border-radius:var(--rad-sm);padding:14px 16px;margin-top:16px;border:1px solid var(--peach-light)}
+.rate-form-title{font-size:.62rem;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--brown-600);margin-bottom:10px}
+.rate-stars-row{display:flex;gap:2px;margin-bottom:10px}
+.rate-star{font-size:1.6rem;cursor:pointer;color:var(--peach-light);background:none;border:none;padding:0 1px;transition:color .1s;line-height:1}
+.rate-star.on{color:var(--terra)}
+.rate-notes{width:100%;border:1px solid var(--peach);border-radius:7px;padding:8px 10px;font-size:.82rem;font-family:var(--font-sans);resize:vertical;min-height:60px;background:white;color:var(--brown-800)}
+.rate-notes:focus{outline:none;border-color:var(--terra);box-shadow:0 0 0 3px rgba(230,126,34,.15)}
+.rate-again-row{display:flex;align-items:center;gap:8px;margin:10px 0}
+.toggle-box{width:38px;height:20px;border-radius:10px;background:var(--peach-light);transition:background .2s;display:flex;align-items:center;padding:2px;border:none;cursor:pointer;flex-shrink:0}
+.toggle-knob{width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:transform .2s;pointer-events:none}
+.toggle-box.on{background:var(--sale)}
+.toggle-box.on .toggle-knob{transform:translateX(18px)}
+.rating-entry{padding:10px 0;border-bottom:1px solid var(--peach-light);font-size:.82rem}
+.rating-entry:last-child{border-bottom:none}
+.rating-entry-head{display:flex;align-items:center;gap:7px;margin-bottom:3px;flex-wrap:wrap}
+.rating-entry-stars{color:var(--terra);letter-spacing:1px}
+.rating-entry-date{font-size:.7rem;color:var(--brown-600)}
+.rating-entry-again{font-size:.67rem;padding:1px 7px;border-radius:10px;background:var(--sale-bg);color:var(--sale)}
+.rating-entry-del{background:none;border:none;cursor:pointer;color:var(--brown-400);font-size:.7rem;margin-left:auto;padding:2px 6px;border-radius:4px;line-height:1}
+.rating-entry-del:hover{background:var(--error-bg);color:var(--error)}
+.rating-notes-txt{color:var(--brown-700);line-height:1.5;font-size:.8rem}
+
+/* ══════════════════════════════════════════════════════════════════
    RECIPE MODAL
 ══════════════════════════════════════════════════════════════════ */
 .modal-backdrop{
@@ -725,6 +750,11 @@ hr.divider{border:none;border-top:1px solid var(--peach-light);margin:0}
       <svg class="icon" viewBox="0 0 24 24"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
       <span class="tab-label">Sales</span>
     </button>
+    <button class="tab" data-tab="ratings" aria-label="Ratings">
+      <div class="tab-pip"></div>
+      <svg class="icon" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      <span class="tab-label">Ratings</span>
+    </button>
   </div>
 
   <div class="sidebar-bottom">
@@ -773,6 +803,10 @@ hr.divider{border:none;border-top:1px solid var(--peach-light);margin:0}
 
     <div class="tab-panel" id="tab-sales">
       <div id="sales-content"></div>
+    </div>
+
+    <div class="tab-panel" id="tab-ratings">
+      <div id="ratings-content"></div>
     </div>
   </div>
 </div>
@@ -866,6 +900,29 @@ hr.divider{border:none;border-top:1px solid var(--peach-light);margin:0}
       <ul class="modal-ingredients" id="recipe-ingredients"></ul>
       <div class="modal-section-title">Instructions</div>
       <ol class="modal-steps" id="recipe-steps"></ol>
+
+      <div style="margin-top:22px;padding-top:20px;border-top:1px solid var(--peach-light)">
+        <div class="modal-section-title">Your ratings</div>
+        <div id="recipe-ratings-list"></div>
+        <div class="rate-form">
+          <div class="rate-form-title">Rate this meal</div>
+          <div class="rate-stars-row" id="rate-stars" role="group" aria-label="Rating">
+            <button class="rate-star" data-val="1" aria-label="1 star">★</button>
+            <button class="rate-star" data-val="2" aria-label="2 stars">★</button>
+            <button class="rate-star" data-val="3" aria-label="3 stars">★</button>
+            <button class="rate-star" data-val="4" aria-label="4 stars">★</button>
+            <button class="rate-star" data-val="5" aria-label="5 stars">★</button>
+          </div>
+          <textarea class="rate-notes" id="rate-notes" placeholder="Notes (optional)…"></textarea>
+          <div class="rate-again-row">
+            <button class="toggle-box on" id="rate-again-toggle" aria-label="Would make again" type="button">
+              <div class="toggle-knob"></div>
+            </button>
+            <span style="font-size:.82rem;font-weight:500;color:var(--brown-700)">Would make again</span>
+          </div>
+          <button class="btn btn-brown" id="btn-save-rating" style="width:100%;margin-top:4px">Save rating</button>
+        </div>
+      </div>
     </div>
   </div>
 </div>
@@ -883,6 +940,7 @@ hr.divider{border:none;border-top:1px solid var(--peach-light);margin:0}
 // ── State ─────────────────────────────────────────────────────────
 let plan = null, household = null, sales = null, recipesIndex = {};
 let currentRun = null;
+let currentRecipeId = null, ratingVal = 0, ratingWouldMakeAgain = true;
 
 // ── DOM ───────────────────────────────────────────────────────────
 const $ = id => document.getElementById(id);
@@ -922,6 +980,7 @@ document.querySelectorAll('.tab[data-tab]').forEach(t => {
     $('tab-' + t.dataset.tab).classList.add('active');
     if (t.dataset.tab === 'stores' && plan) renderStores(plan);
     if (t.dataset.tab === 'sales') loadSales();
+    if (t.dataset.tab === 'ratings') loadRatings();
   });
 });
 
@@ -1426,9 +1485,21 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeRecip
 
 function closeRecipe() { recipeBackdrop.classList.remove('open'); }
 
+function recipeSlug(title) {
+  return title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').substring(0, 80);
+}
+
 function openRecipe(title) {
   const r = recipesIndex[title];
   if (!r) { console.warn('Recipe not found:', title); return; }
+
+  currentRecipeId = recipeSlug(title);
+  ratingVal = 0;
+  ratingWouldMakeAgain = true;
+  document.querySelectorAll('#rate-stars .rate-star').forEach(s => s.classList.remove('on'));
+  $('rate-notes').value = '';
+  $('rate-again-toggle').classList.add('on');
+  loadRecipeRatings(currentRecipeId);
 
   $('recipe-title').textContent = r.title;
 
@@ -1466,6 +1537,142 @@ function openRecipe(title) {
 
   recipeBackdrop.classList.add('open');
   $('recipe-modal').scrollTop = 0;
+}
+
+// ── Ratings ───────────────────────────────────────────────────────
+(function initRatingUI() {
+  const stars = document.querySelectorAll('#rate-stars .rate-star');
+  stars.forEach(star => {
+    star.addEventListener('mouseenter', () => {
+      const v = +star.dataset.val;
+      stars.forEach(s => s.classList.toggle('on', +s.dataset.val <= v));
+    });
+    star.addEventListener('mouseleave', () => {
+      stars.forEach(s => s.classList.toggle('on', +s.dataset.val <= ratingVal));
+    });
+    star.addEventListener('click', () => {
+      ratingVal = +star.dataset.val;
+      stars.forEach(s => s.classList.toggle('on', +s.dataset.val <= ratingVal));
+    });
+  });
+
+  $('rate-again-toggle').addEventListener('click', () => {
+    ratingWouldMakeAgain = !ratingWouldMakeAgain;
+    $('rate-again-toggle').classList.toggle('on', ratingWouldMakeAgain);
+  });
+
+  $('btn-save-rating').addEventListener('click', async () => {
+    if (!currentRecipeId || !ratingVal) { alert('Please select a star rating first.'); return; }
+    const btn = $('btn-save-rating');
+    setLoading(btn, true);
+    try {
+      const res = await fetch('/api/ratings', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          recipe_id: currentRecipeId,
+          rating: ratingVal,
+          notes: $('rate-notes').value.trim(),
+          would_make_again: ratingWouldMakeAgain,
+          cooked_on: new Date().toISOString().slice(0, 10),
+        }),
+      });
+      if (!res.ok) throw new Error(await res.text());
+      ratingVal = 0;
+      document.querySelectorAll('#rate-stars .rate-star').forEach(s => s.classList.remove('on'));
+      $('rate-notes').value = '';
+      loadRecipeRatings(currentRecipeId);
+      if ($('tab-ratings').classList.contains('active')) loadRatings();
+    } catch (e) {
+      alert('Save failed: ' + e.message);
+    } finally {
+      setLoading(btn, false);
+    }
+  });
+})();
+
+async function loadRecipeRatings(recipeId) {
+  const el = $('recipe-ratings-list');
+  el.innerHTML = `<div class="sk" style="height:36px;border-radius:6px;margin-bottom:10px"></div>`;
+  try {
+    const res = await fetch(`/api/ratings/${recipeId}`);
+    const ratings = await res.json();
+    renderRecipeRatings(ratings);
+  } catch { el.innerHTML = ''; }
+}
+
+function renderRecipeRatings(ratings) {
+  const el = $('recipe-ratings-list');
+  if (!ratings.length) {
+    el.innerHTML = `<div style="font-size:.8rem;color:var(--brown-600);margin-bottom:4px">No ratings yet.</div>`;
+    return;
+  }
+  el.innerHTML = ratings.map(r => `
+    <div class="rating-entry">
+      <div class="rating-entry-head">
+        <span class="rating-entry-stars">${'★'.repeat(r.rating)}${'☆'.repeat(5 - r.rating)}</span>
+        <span class="rating-entry-date">${r.cooked_on}</span>
+        ${r.would_make_again ? `<span class="rating-entry-again">↩ Make again</span>` : ''}
+        <button class="rating-entry-del" onclick="deleteRating(${r.id})" aria-label="Delete">✕</button>
+      </div>
+      ${r.notes ? `<div class="rating-notes-txt">${r.notes}</div>` : ''}
+    </div>`).join('');
+}
+
+async function deleteRating(id) {
+  if (!confirm('Delete this rating?')) return;
+  await fetch(`/api/ratings/${id}`, { method: 'DELETE' });
+  if (currentRecipeId) loadRecipeRatings(currentRecipeId);
+  if ($('tab-ratings').classList.contains('active')) loadRatings();
+}
+
+async function loadRatings() {
+  const el = $('ratings-content');
+  el.innerHTML = `<div class="sk" style="height:300px"></div>`;
+  try {
+    const res = await fetch('/api/ratings');
+    const ratings = await res.json();
+    renderRatings(ratings);
+  } catch (e) {
+    el.innerHTML = `<div class="err-banner">⚠ ${e.message}</div>`;
+  }
+}
+
+function renderRatings(ratings) {
+  const el = $('ratings-content');
+  if (!ratings.length) {
+    el.innerHTML = `
+      <div style="text-align:center;padding:48px 24px">
+        <div style="font-size:2.5rem;margin-bottom:12px">★</div>
+        <div style="font-family:var(--font-serif);font-size:1.1rem;font-weight:700;color:var(--brown-800);margin-bottom:8px">No ratings yet</div>
+        <div style="font-size:.84rem;color:var(--brown-600);max-width:280px;margin:0 auto">
+          Open a recipe from your plan and tap <strong>Rate this meal</strong> after you've cooked it.
+        </div>
+      </div>`;
+    return;
+  }
+  const rows = ratings.map(r => {
+    const name = r.recipes?.name || r.recipe_id;
+    const cuisine = r.recipes?.cuisine || '';
+    return `<tr>
+      <td>
+        <div class="item-name">${name}</div>
+        ${cuisine ? `<div class="item-recipes">${cuisine}</div>` : ''}
+      </td>
+      <td style="color:var(--terra);letter-spacing:2px;white-space:nowrap">${'★'.repeat(r.rating)}${'☆'.repeat(5 - r.rating)}</td>
+      <td style="font-size:.76rem;color:var(--brown-600);white-space:nowrap">${r.cooked_on}</td>
+      <td>${r.would_make_again ? `<span class="badge b-green">↩ Again</span>` : `<span class="badge b-neutral">One-time</span>`}</td>
+      <td style="font-size:.78rem;color:var(--brown-700);max-width:200px">${r.notes || '—'}</td>
+    </tr>`;
+  }).join('');
+  el.innerHTML = `
+    <div class="sec-title" style="margin-bottom:16px">${ratings.length} meal${ratings.length !== 1 ? 's' : ''} rated</div>
+    <div class="card">
+      <div class="tbl-wrap"><table class="tbl">
+        <thead><tr><th>Meal</th><th>Rating</th><th>Cooked</th><th>Make Again?</th><th>Notes</th></tr></thead>
+        <tbody>${rows}</tbody>
+      </table></div>
+    </div>`;
 }
 
 // ── Boot ──────────────────────────────────────────────────────────

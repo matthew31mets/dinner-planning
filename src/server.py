@@ -6,6 +6,7 @@ Run with:
 """
 
 import asyncio
+import datetime
 import json
 import os
 import shutil
@@ -17,6 +18,8 @@ from typing import AsyncGenerator
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import JSONResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
+
+from src import db
 
 ROOT = Path(__file__).parent.parent
 
@@ -41,6 +44,14 @@ def _seed_persistent_dir():
             dst = DATA / src.name
             if not dst.exists():
                 shutil.copy2(src, dst)
+
+    recipes_path = DATA / "recipes.json"
+    if recipes_path.exists():
+        try:
+            with open(recipes_path) as f:
+                db.sync_recipes(json.load(f))
+        except Exception:
+            pass
 
 
 # ── Helpers ──────────────────────────────────────────────────────────────────
@@ -247,6 +258,42 @@ def get_sales(run_date: str):
                 "sales": sorted(sales, key=lambda x: x["food_name"]),
             })
     return {"stores": stores}
+
+
+# ── Ratings ───────────────────────────────────────────────────────────────────
+
+@app.get("/api/ratings")
+def get_all_ratings():
+    try:
+        return db.all_ratings()
+    except Exception:
+        return []
+
+
+@app.get("/api/ratings/{recipe_id}")
+def get_recipe_ratings(recipe_id: str):
+    try:
+        return db.get_ratings(recipe_id)
+    except Exception:
+        return []
+
+
+@app.post("/api/ratings")
+def create_rating(data: dict):
+    today = str(datetime.date.today())
+    return db.add_rating(
+        recipe_slug=data["recipe_id"],
+        rating=int(data["rating"]),
+        notes=data.get("notes", ""),
+        would_make_again=bool(data.get("would_make_again", True)),
+        cooked_on=data.get("cooked_on", today),
+    )
+
+
+@app.delete("/api/ratings/{rating_id}")
+def remove_rating(rating_id: int):
+    db.delete_rating(rating_id)
+    return {"ok": True}
 
 
 # ── Static files (must be last) ───────────────────────────────────────────────
