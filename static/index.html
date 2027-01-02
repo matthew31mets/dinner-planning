@@ -1513,14 +1513,6 @@ function openRecipe(title) {
   const r = recipesIndex[title];
   if (!r) { console.warn('Recipe not found:', title); return; }
 
-  currentRecipeId = recipeSlug(title);
-  ratingVal = 0;
-  ratingWouldMakeAgain = true;
-  document.querySelectorAll('#rate-stars .rate-star').forEach(s => s.classList.remove('on'));
-  $('rate-notes').value = '';
-  $('rate-again-toggle').classList.add('on');
-  loadRecipeRatings(currentRecipeId);
-
   $('recipe-title').textContent = r.title;
 
   $('recipe-cuisine-row').innerHTML = `
@@ -1557,6 +1549,18 @@ function openRecipe(title) {
 
   recipeBackdrop.classList.add('open');
   $('recipe-modal').scrollTop = 0;
+
+  try {
+    currentRecipeId = recipeSlug(title);
+    ratingVal = 0;
+    ratingWouldMakeAgain = true;
+    document.querySelectorAll('#rate-stars .rate-star').forEach(s => s.classList.remove('on'));
+    $('rate-notes').value = '';
+    $('rate-again-toggle').classList.add('on');
+    loadRecipeRatings(currentRecipeId);
+  } catch (e) {
+    console.warn('Rating setup failed:', e);
+  }
 }
 
 // ── Ratings ───────────────────────────────────────────────────────
