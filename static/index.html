@@ -710,19 +710,14 @@ hr.divider{border:none;border-top:1px solid var(--peach-light);margin:0}
   }
   .main{
     margin-left:0;
-    padding-bottom:calc(60px + env(safe-area-inset-bottom));
-  }
-  .main::after{
-    content:'';
-    position:fixed;
-    bottom:calc(60px + env(safe-area-inset-bottom));
-    left:0;right:0;height:28px;
-    background:linear-gradient(to bottom,transparent,var(--cream));
-    pointer-events:none;
-    z-index:99;
+    height:calc(100vh - 60px - env(safe-area-inset-bottom));
+    min-height:0;
+    overflow-y:auto;
+    -webkit-overflow-scrolling:touch;
+    padding-bottom:0;
   }
   .logo-text{display:none}
-  .page{padding:18px 16px calc(72px + env(safe-area-inset-bottom))}
+  .page{padding:18px 16px 24px}
   .topbar{padding:0 16px}
 }
   </style>
