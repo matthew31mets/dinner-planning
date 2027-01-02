@@ -714,10 +714,10 @@ hr.divider{border:none;border-top:1px solid var(--peach-light);margin:0}
   }
   .main{
     margin-left:0;
-    padding-bottom:60px;
+    padding-bottom:calc(64px + env(safe-area-inset-bottom));
   }
   .logo-text{display:none}
-  .page{padding:18px 16px 90px}
+  .page{padding:18px 16px calc(90px + env(safe-area-inset-bottom))}
   .topbar{padding:0 16px}
 }
   </style>
